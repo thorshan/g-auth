@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "ESNext" /* Use latest JS features */,
+    "module": "NodeNext" /* Required for modern Node.js ESM/CJS logic */,
+    "moduleResolution": "NodeNext",
+    "lib": ["ESNext"] /* Standard library for Node (no DOM) */,
+
+    /* Project Structure */
+    "rootDir": "./src" /* Where your TS files are */,
+    "outDir": "./dist" /* Where compiled JS goes */,
+    "removeComments": true,
+    "sourceMap": true /* Helps with debugging */,
+
+    /* Strictness & Safety */
+    "strict": true /* Enable all strict type-checking */,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true /* Keep code clean */,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+
+    /* Interop & Advanced */
+    "esModuleInterop": true /* Simplifies importing CJS modules */,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true /* Faster builds by skipping type check of decl files */,
+    "resolveJsonModule": true /* Allows importing .json files directly */,
+  },
+  "include": ["src/**/*"] /* Only compile files in src */,
+  "exclude": [
+    "node_modules",
+    "**/*.spec.ts",
+  ] /* Ignore dependencies and tests in build */,
+}
